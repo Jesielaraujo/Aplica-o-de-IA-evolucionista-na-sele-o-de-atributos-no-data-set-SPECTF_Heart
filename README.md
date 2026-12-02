@@ -1,0 +1,1 @@
+# Aplica-o-de-IA-evolucionista-na-sele-o-de-atributos-no-data-set-SPECTF_Heart
